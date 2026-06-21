@@ -1,0 +1,231 @@
+
+
+1. What is File Handling in Python? Explain any four file modes with examples.
+
+Answer:
+File Handling in Python is the process of creating, opening, reading, writing, and closing files. It allows programs to store and retrieve data permanently.
+
+Four File Modes:
+
+1. r (Read Mode)
+   Opens a file for reading.
+   Example:
+   f = open("data.txt", "r")
+
+2. w (Write Mode)
+   Opens a file for writing. If the file exists, its contents are overwritten.
+   Example:
+   f = open("data.txt", "w")
+
+3. a (Append Mode)
+   Opens a file for appending data at the end.
+   Example:
+   f = open("data.txt", "a")
+
+4. x (Create Mode)
+   Creates a new file. Gives an error if the file already exists.
+   Example:
+   f = open("data.txt", "x")
+
+---
+
+2. What are lists and tuples? What is the key difference between the two?
+
+Answer:
+
+List:
+A list is an ordered collection of elements that can be modified after creation.
+
+Example:
+my_list = [10, 20, 30]
+
+Tuple:
+A tuple is an ordered collection of elements that cannot be modified after creation.
+
+Example:
+my_tuple = (10, 20, 30)
+
+Key Difference:
+Lists are mutable (changeable), whereas tuples are immutable (unchangeable).
+
+---
+
+3. WAP (Write a program) which takes a sequence of numbers and checks if all numbers are unique.
+
+Program:
+
+numbers = input("Enter numbers separated by spaces: ").split()
+
+if len(numbers) == len(set(numbers)):
+print("All numbers are unique")
+else:
+print("Duplicate numbers found")
+
+---
+
+4. What is the difference between read(), readline(), and readlines() methods in File Handling?
+
+Answer:
+
+1. read()
+   Reads the entire file content as a single string.
+
+   Example:
+   f.read()
+
+2. readline()
+   Reads only one line at a time.
+
+   Example:
+   f.readline()
+
+3. readlines()
+   Reads all lines and returns them as a list.
+
+   Example:
+   f.readlines()
+
+---
+
+5. What are Arbitrary Arguments?
+
+Answer:
+Arbitrary Arguments allow a function to accept any number of arguments. They are represented using *args.
+
+Example:
+
+def display(*args):
+for item in args:
+print(item)
+
+display(1, 2, 3, 4)
+
+Output:
+1
+2
+3
+4
+
+---
+
+6. How can you create and use a Module in Python?
+
+Answer:
+
+A module is a Python file containing functions and variables.
+
+Step 1: Create a module file.
+
+File: mymodule.py
+
+def greet():
+print("Hello")
+
+Step 2: Use the module in another program.
+
+import mymodule
+mymodule.greet()
+
+Output:
+Hello
+
+---
+
+7. How can you return a range of characters of a string?
+
+Answer:
+
+A range of characters can be returned using slicing.
+
+Example:
+
+text = "Python"
+print(text[1:4])
+
+Output:
+yth
+
+Syntax:
+string[start:end]
+
+---
+
+8. Write a Python program to print the following pattern:
+
+*
+* *
+
+---
+
+---
+
+---
+
+Program:
+
+for i in range(1, 6):
+for j in range(i):
+print("*", end=" ")
+print()
+
+Output:
+
+*
+* *
+
+---
+
+---
+
+---
+
+---
+
+9. Write a Python program to print reverse number pattern:
+
+1 2 3 4 5
+1 2 3 4
+1 2 3
+1 2
+1
+
+Program:
+
+for i in range(5, 0, -1):
+for j in range(1, i + 1):
+print(j, end=" ")
+print()
+
+Output:
+
+1 2 3 4 5
+1 2 3 4
+1 2 3
+1 2
+1
+
+---
+
+10. What is slicing in Python?
+
+Answer:
+
+Slicing is a technique used to extract a portion of a sequence such as a string, list, or tuple.
+
+Syntax:
+sequence[start:end:step]
+
+Example:
+
+text = "Python"
+print(text[1:5])
+
+Output:
+ytho
+
+Advantages:
+
+1. Easy extraction of data.
+2. Reduces code complexity.
+3. Works with strings, lists, and tuples.
+
